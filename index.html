@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3b0a6b">
+  <title>Dibner Buddy Mockup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="proto-banner">Prototype | UI mockup</div>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Home">
+    
+      <span class="brand-text">
+        <strong>Bern Dibner Library</strong>
+        <small>Study Room Availability &amp; Reservations</small>
+      </span>
+    </a>
+  </header>
+
+  <main id="app" tabindex="-1">
+
+    <!-- HOME PAGE -->
+    <section class="view" data-view="home">
+      <nav class="tiles">
+        <a class="tile" href="#/checkin">
+          <span class="tile-num">01</span>
+          <span class="tile-title">Check in</span>
+          <span class="tile-sub">Already booked? Check in to confirm your reservation</span>
+          <span class="tile-arrow">→</span>
+        </a>
+        <a class="tile" href="#/status">
+          <span class="tile-num">02</span>
+          <span class="tile-title">Room status</span>
+          <span class="tile-sub">See availability &amp; reserve a room.</span>
+          <span class="tile-arrow">→</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- CHECK IN -->
+    <section class="view" data-view="checkin">
+      <a href="#/" class="back">← Back</a>
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2>Check in</h2>
+      </div>
+
+      <div class="card">
+        <h3>Already booked <span class="js-room">this room</span>?</h3>
+        <p>Check-ins will be handled by NYU's room reservation system, LibCal.</p>
+        <div class="notice">
+          <b>Note:</b> This button will redirect to the LibCal's check-in page, a feature we propose to be implemented in LibCal.
+        </div>
+        <a class="btn primary block" href="https://nyu.libcal.com/reserve/dibner-group-study">Continue to LibCal</a>
+        <a href="#/status" class="btn ghost block">No booking? Reserve a room</a>
+      </div>
+    </section>
+
+    <!--  ROOM STATUS  -->
+    <section class="view" data-view="status">
+      <a href="#/" class="back">← Back</a>
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2>Room status</h2>
+      </div>
+
+      <p class="intro">See availability &amp; reserve a room on LibCal.</p>
+
+      <!-- "#:~:text=..." opens the page scrolled to footer . -->
+      <div class="tiles">
+        <a class="tile" href="https://nyu.libcal.com/reserve/dibner-group-study#:~:text=Powered%20by%20Springshare">
+          <span class="tile-num" aria-hidden="true">↗</span>
+          <span class="tile-title">Group study rooms</span>
+          <span class="tile-sub">Dibner · Small Groups</span>
+          <span class="tile-arrow">→</span>
+        </a>
+        <a class="tile" href="https://nyu.libcal.com/reserve/dibner-large-group-study#:~:text=Powered%20by%20Springshare">
+          <span class="tile-num" aria-hidden="true">↗</span>
+          <span class="tile-title">Large group study rooms</span>
+          <span class="tile-sub">Dibner · larger groups</span>
+          <span class="tile-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>
